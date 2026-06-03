@@ -1,0 +1,20 @@
+export const T = {
+  bg: "#04040e",
+  bg1: "#080818",
+  glass: "rgba(255,255,255,0.028)",
+  glassH: "rgba(255,255,255,0.052)",
+  bdr: "rgba(120,140,255,0.1)",
+  bdrH: "rgba(120,140,255,0.22)",
+  ind: "#6366f1",
+  vio: "#8b5cf6",
+  blu: "#3b82f6",
+  cyn: "#22d3ee",
+  grn: "#4ade80",
+  txt: "#eeeeff",
+  txt2: "rgba(200,200,255,0.62)",
+  mut: "rgba(160,160,220,0.38)",
+  grad: "linear-gradient(135deg,#6366f1,#8b5cf6)",
+  fd: '"Syne",system-ui,sans-serif',
+  fb: '"DM Sans",system-ui,sans-serif',
+};
+

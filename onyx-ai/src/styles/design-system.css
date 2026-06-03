@@ -1,0 +1,64 @@
+/* Global ONYX cinematic design tokens */
+
+:root {
+  --onyx-bg-0: #050508;
+  --onyx-bg-1: #0a0a10;
+  --onyx-surface: rgba(255, 255, 255, 0.06);
+  --onyx-surface-2: rgba(255, 255, 255, 0.10);
+  --onyx-stroke: rgba(255, 255, 255, 0.12);
+
+  --onyx-glow-cyan: rgba(34, 211, 238, 0.55);
+  --onyx-glow-purple: rgba(167, 139, 250, 0.50);
+  --onyx-glow-magenta: rgba(244, 114, 182, 0.45);
+
+  --onyx-text-primary: rgba(255, 255, 255, 0.92);
+  --onyx-text-secondary: rgba(255, 255, 255, 0.68);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    color-scheme: dark;
+  }
+}
+
+/* Animated mesh gradients */
+.onyx-mesh {
+  background: radial-gradient(circle at 20% 10%, rgba(34, 211, 238, 0.25), transparent 55%),
+    radial-gradient(circle at 80% 15%, rgba(167, 139, 250, 0.18), transparent 55%),
+    radial-gradient(circle at 50% 90%, rgba(244, 114, 182, 0.14), transparent 55%);
+  filter: saturate(1.1);
+  animation: onyx-mesh-shift 14s ease-in-out infinite;
+}
+
+@keyframes onyx-mesh-shift {
+  0% {
+    transform: translate3d(0px, 0px, 0) scale(1);
+  }
+
+  50% {
+    transform: translate3d(-14px, 10px, 0) scale(1.03);
+  }
+
+  100% {
+    transform: translate3d(0px, 0px, 0) scale(1);
+  }
+}
+
+/* Glass utility */
+.onyx-glass {
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.08), rgba(255, 255, 255, 0.04));
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  backdrop-filter: blur(16px);
+}
+
+/* Holographic glow utility */
+.onyx-holo {
+  box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.06),
+    0 0 55px rgba(34, 211, 238, 0.16),
+    0 0 95px rgba(167, 139, 250, 0.10);
+}
+
+/* Floating cinematic lighting */
+.onyx-cinematic-shadow {
+  box-shadow: 0 20px 80px rgba(0, 0, 0, 0.62);
+}
